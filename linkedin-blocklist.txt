@@ -29,3 +29,8 @@ linkedin.com##.jobs-search-results-list__list-item:has-text(/Hire Feed/i)
 linkedin.com##.jobs-search-results-list__list-item:has-text(/Quick Hire Staffing/i)
 linkedin.com##.job-card-container:has-text(/Quick Hire Staffing/i)
 linkedin.com##.jobs-search-results-list__list-item:has-text(/Quick Hire Staffing/i)
+
+! Block Hired for referral scam micro1.ai
+linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
+linkedin.com##.job-card-container:has-text(/hired/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
