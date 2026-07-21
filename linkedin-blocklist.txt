@@ -34,3 +34,8 @@ linkedin.com##.jobs-search-results-list__list-item:has-text(/Quick Hire Staffing
 linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
 linkedin.com##.job-card-container:has-text(/hired/i)
 linkedin.com##.jobs-search-results-list__list-item:has-text(/hired/i)
+
+! Block Alignerr as AI data aggregator
+linkedin.com##.jobs-search-results-list__list-item:has-text(/alignerr/i)
+linkedin.com##.job-card-container:has-text(/alignerr/i)
+linkedin.com##.jobs-search-results-list__list-item:has-text(/alignerr/i)
